@@ -1,0 +1,38 @@
+[
+  {
+    "titulo": "Alerta de Sistema",
+    "mensagemHtml": "<strong>Atualização crítica disponível!</strong><br>Clique <a href='#' class='text-decoration-none'>aqui</a> para fazer o download.",
+    "icone": "bi bi-exclamation-triangle-fill",
+    "tipo": "warning"
+  },
+  {
+    "titulo": "Próximos Eventos",
+    "mensagemHtml": "<ul class='list-unstyled mb-0'><li>🕐 <strong>14:00</strong> - Reunião com equipe</li><li>🕕 <strong>16:30</strong> - Apresentação do projeto</li><li>🕘 <strong>19:00</strong> - Happy hour da empresa</li></ul>",
+    "icone": "bi bi-calendar-event",
+    "tipo": "info"
+  },
+  {
+    "titulo": "Relatório de Vendas",
+    "mensagemHtml": "<div class='text-center'><h4 class='text-success'>↗️ +23%</h4><p class='mb-0'>Aumento nas vendas este mês<br><small class='text-muted'>Em comparação com o mês anterior</small></p></div>",
+    "icone": "bi bi-graph-up-arrow",
+    "tipo": "success"
+  },
+  {
+    "titulo": "Manutenção Programada",
+    "mensagemHtml": "<div class='alert alert-light p-2 mb-0'><strong>Domingo, 02/02</strong><br>Sistema ficará indisponível das 02h às 06h para manutenção preventiva.</div>",
+    "icone": "bi bi-tools",
+    "tipo": "secondary"
+  },
+  {
+    "titulo": "Meta do Mês",
+    "mensagemHtml": "<div class='progress mb-2'><div class='progress-bar bg-success' style='width: 75%'></div></div><p class='mb-0'><strong>75% concluído</strong><br>Faltam apenas R$ 12.500 para atingir a meta!</p>",
+    "icone": "bi bi-bullseye",
+    "tipo": "primary"
+  },
+  {
+    "titulo": "Erro de Conectividade",
+    "mensagemHtml": "Falha na conexão com o servidor de backup.<br><code>Error: Connection timeout (502)</code><br><small>Contate o suporte técnico se o problema persistir.</small>",
+    "icone": "bi bi-wifi-off",
+    "tipo": "danger"
+  }
+]

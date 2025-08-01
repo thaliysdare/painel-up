@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Alerta de sistema",
+    "mensagemHtml": "Atualização disponível para download.",
+    "icone": "bi bi-exclamation-circle",
+    "tipo": "warning"
+  },
+  {
+    "titulo": "Novo evento",
+    "mensagemHtml": "Reunião com o time às 14h. <ul><li>Local: Sala de reuniões</li><li>Duração: 1 hora</li></ul>",
+    "icone": "bi bi-calendar-event",
+    "tipo":"success"
+  },
+  {
+    "titulo": "Mensagem do RH",
+    "mensagemHtml": "Envie seu ponto até sexta-feira.<br>Não esqueça!",
+    "icone": "bi bi-people",
+    "tipo":"info"
+  }
+]

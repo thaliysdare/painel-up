@@ -1,0 +1,28 @@
+{
+  "name": "painel-up",
+  "version": "1.0.0",
+  "description": "Um painel dinâmico e responsivo para exibir informações em cards expansíveis",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "serve": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "painel",
+    "dashboard",
+    "javascript",
+    "bootstrap",
+    "cards",
+    "responsive"
+  ],
+  "author": "Thaliys Antunes Daré",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thaliysdare/painel-up.git"
+  },
+  "bugs": {
+    "url": "https://github.com/thaliysdare/painel-up/issues"
+  },
+  "homepage": "https://github.com/thaliysdare/painel-up#readme"
+}
